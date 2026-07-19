@@ -1,0 +1,11 @@
+{
+  "name": "screenshot-agent",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Screenshot → intent extraction → Todoist. Executive assistant for your camera roll.",
+  "devDependencies": {
+    "@types/node": "^26.1.1",
+    "@vercel/node": "^3.0.0",
+    "typescript": "5.4"
+  }
+}
